@@ -1,0 +1,6 @@
+CreditScore,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Geography_France,Geography_Germany,Geography_Spain
+619,1,42,2,0.0,1,1,1,101348.88,True,False,False
+608,1,41,1,83807.86,1,0,1,112542.58,False,False,True
+502,1,42,8,159660.8,3,1,0,113931.57,True,False,False
+699,1,39,1,0.0,2,0,0,93826.63,True,False,False
+850,1,43,2,125510.82,1,1,1,79084.1,False,False,True
